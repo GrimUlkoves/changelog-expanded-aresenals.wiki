@@ -45,6 +45,12 @@ General changes were made to improve wording, formatting, and grammatical errors
 **Rebalance:** Mancatcher
 - Increased damage from 1d3 to 1d10
 
+**Removed:** Kaiken
+- Design overlap made this and other weapons redundant; can be reflavored using the Fan Knife.
+
+**Removed:** Kunai
+- Design overlap made this and other weapons redundant; can be reflavored using the Throwing Knife.
+
 ## ==| Feats |==
 
 Removed: Combat Technician
