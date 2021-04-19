@@ -1,0 +1,1 @@
+To view a change-log go ahead and look to the right, you'll find pages labeled **Update 1** alongside a date, these are the updates in order of post and date!
