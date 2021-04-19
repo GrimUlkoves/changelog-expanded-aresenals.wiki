@@ -85,11 +85,11 @@ Removed: Combat Technician
 
 **New Addition:** Devout
 - New Feat
- + Suited for religious characters who wish to closely serve their faith
+  + Suited for religious characters who wish to closely serve their faith
 
 **New Addition:** Naturalist
 - New Feat
- + Suited for characters with knowledge on the natural world and its' denizens
+  + Suited for characters with knowledge on the natural world and its' denizens
 
 ## ==| Runestones |==
 
