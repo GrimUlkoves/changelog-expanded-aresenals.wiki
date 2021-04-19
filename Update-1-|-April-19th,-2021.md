@@ -32,7 +32,7 @@ General changes were made to improve wording, formatting, and grammatical errors
 **Rebalance:** Light Hammer
 - Removed Momentum; added Concussive (See Above for Concussive property)
 
-**Rebalance: **Chakram
+**Rebalance:** Chakram
 - Reduced Thrown range to 40/120 from 40/160
 
 **Moved:** Bolas
