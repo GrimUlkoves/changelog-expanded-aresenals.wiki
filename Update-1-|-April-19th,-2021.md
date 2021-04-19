@@ -42,7 +42,7 @@ General changes were made to improve wording, formatting, and grammatical errors
 - Removed Clandestine; added Special property
   + Wrist Blades can be attached to an article of clothing around the forearm or attached underneath gloves or gauntlets.
 
-Rebalance: Mancatcher
+**Rebalance:** Mancatcher
 - Increased damage from 1d3 to 1d10
 
 ## ==| Feats |==
